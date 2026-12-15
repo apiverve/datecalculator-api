@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_datecalculator: ^1.2.7
+  apiverve_datecalculator: ^1.2.8
 ```
 
 Then run:
@@ -59,6 +59,12 @@ void main() async {
     "weeks": 52,
     "months": 11,
     "years": 0,
+    "exact": {
+      "years": 0,
+      "months": 11,
+      "days": 30,
+      "text": "0 years, 11 months, 30 days"
+    },
     "start": {
       "date": "2022-01-01",
       "day": "Saturday",

@@ -62,6 +62,7 @@ class DatecalculatorData {
   num? weeks;
   num? months;
   num? years;
+  DatecalculatorDataExact? exact;
   DatecalculatorDataStart? start;
   DatecalculatorDataEnd? end;
 
@@ -72,6 +73,7 @@ class DatecalculatorData {
     this.weeks,
     this.months,
     this.years,
+    this.exact,
     this.start,
     this.end,
   });
@@ -83,8 +85,30 @@ class DatecalculatorData {
       weeks: json['weeks'],
       months: json['months'],
       years: json['years'],
+      exact: json['exact'] != null ? DatecalculatorDataExact.fromJson(json['exact']) : null,
       start: json['start'] != null ? DatecalculatorDataStart.fromJson(json['start']) : null,
       end: json['end'] != null ? DatecalculatorDataEnd.fromJson(json['end']) : null,
+    );
+}
+
+class DatecalculatorDataExact {
+  num? years;
+  num? months;
+  num? days;
+  String? text;
+
+  DatecalculatorDataExact({
+    this.years,
+    this.months,
+    this.days,
+    this.text,
+  });
+
+  factory DatecalculatorDataExact.fromJson(Map<String, dynamic> json) => DatecalculatorDataExact(
+      years: json['years'],
+      months: json['months'],
+      days: json['days'],
+      text: json['text'],
     );
 }
 
