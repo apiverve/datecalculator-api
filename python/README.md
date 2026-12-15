@@ -113,6 +113,12 @@ print(result)
     "weeks": 52,
     "months": 11,
     "years": 0,
+    "exact": {
+      "years": 0,
+      "months": 11,
+      "days": 30,
+      "text": "0 years, 11 months, 30 days"
+    },
     "start": {
       "date": "2022-01-01",
       "day": "Saturday",
