@@ -31,6 +31,7 @@ declare module '@apiverve/datecalculator' {
       weeks:   number | null;
       months:  number | null;
       years:   number | null;
+      exact:   Exact;
       start:   End;
       end:     End;
   }
@@ -41,6 +42,13 @@ declare module '@apiverve/datecalculator' {
       month: null | string;
       year:  null | string;
       words: null | string;
+  }
+  
+  interface Exact {
+      years:  number | null;
+      months: number | null;
+      days:   number | null;
+      text:   null | string;
   }
 
   export default class datecalculatorWrapper {
