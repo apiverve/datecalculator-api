@@ -50,6 +50,9 @@ namespace APIVerve.API.DateCalculator
         [JsonProperty("years")]
         public long? Years { get; set; }
 
+        [JsonProperty("exact")]
+        public Exact Exact { get; set; }
+
         [JsonProperty("start")]
         public End Start { get; set; }
 
@@ -73,6 +76,21 @@ namespace APIVerve.API.DateCalculator
 
         [JsonProperty("words")]
         public string Words { get; set; }
+    }
+
+    public partial class Exact
+    {
+        [JsonProperty("years")]
+        public long? Years { get; set; }
+
+        [JsonProperty("months")]
+        public long? Months { get; set; }
+
+        [JsonProperty("days")]
+        public long? Days { get; set; }
+
+        [JsonProperty("text")]
+        public string Text { get; set; }
     }
 
     public partial class Premium
