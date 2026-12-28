@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_datecalculator: ^1.2.8
+  apiverve_datecalculator: ^1.2.9
 ```
 
 Then run:
